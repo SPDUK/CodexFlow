@@ -1,18 +1,1 @@
-<svg width="960" height="360" viewBox="0 0 960 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Flowie mascot placeholder</title>
-  <desc id="desc">A cheerful placeholder banner for the Flowie mascot.</desc>
-  <rect width="960" height="360" rx="32" fill="#F6F8FB"/>
-  <rect x="24" y="24" width="912" height="312" rx="28" fill="#FFFFFF" stroke="#D8DEE8" stroke-width="2"/>
-  <circle cx="222" cy="174" r="74" fill="#BFE7D2"/>
-  <path d="M174 170c18-48 78-61 112-20 30 36 11 89-34 103-49 15-96-32-78-83Z" fill="#54B68A"/>
-  <circle cx="202" cy="166" r="8" fill="#17313B"/>
-  <circle cx="248" cy="166" r="8" fill="#17313B"/>
-  <path d="M203 204c16 15 35 15 52 0" stroke="#17313B" stroke-width="8" stroke-linecap="round"/>
-  <path d="M171 111c19-27 54-43 87-35-11 21-32 37-62 44" fill="#7AD0A7"/>
-  <path d="M288 108c29-2 56 14 69 40-27 4-53-5-75-29" fill="#8ED9B7"/>
-  <rect x="390" y="106" width="340" height="28" rx="14" fill="#D8DEE8"/>
-  <rect x="390" y="158" width="430" height="22" rx="11" fill="#E7EBF1"/>
-  <rect x="390" y="198" width="386" height="22" rx="11" fill="#E7EBF1"/>
-  <rect x="390" y="248" width="210" height="34" rx="17" fill="#54B68A"/>
-  <text x="632" y="274" fill="#6B7688" font-family="Arial, sans-serif" font-size="22" font-weight="700">Flowie mascot coming soon</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" fill="none" aria-labelledby="title desc" role="img" viewBox="0 0 960 360"><title id="title">Flowie mascot placeholder</title><desc id="desc">A cheerful placeholder banner for the Flowie mascot.</desc><rect width="960" height="360" fill="#F6F8FB" rx="32"/><rect width="912" height="312" x="24" y="24" fill="#FFF" stroke="#D8DEE8" stroke-width="2" rx="28"/><circle cx="222" cy="174" r="74" fill="#BFE7D2"/><path fill="#54B68A" d="M174 170c18-48 78-61 112-20 30 36 11 89-34 103-49 15-96-32-78-83Z"/><circle cx="202" cy="166" r="8" fill="#17313B"/><circle cx="248" cy="166" r="8" fill="#17313B"/><path stroke="#17313B" stroke-linecap="round" stroke-width="8" d="M203 204c16 15 35 15 52 0"/><path fill="#7AD0A7" d="M171 111c19-27 54-43 87-35-11 21-32 37-62 44"/><path fill="#8ED9B7" d="M288 108c29-2 56 14 69 40-27 4-53-5-75-29"/><rect width="340" height="28" x="390" y="106" fill="#D8DEE8" rx="14"/><rect width="430" height="22" x="390" y="158" fill="#E7EBF1" rx="11"/><rect width="386" height="22" x="390" y="198" fill="#E7EBF1" rx="11"/><rect width="210" height="34" x="390" y="248" fill="#54B68A" rx="17"/><text x="632" y="274" fill="#6B7688" font-family="Arial, sans-serif" font-size="22" font-weight="700">Flowie mascot coming soon</text></svg>
