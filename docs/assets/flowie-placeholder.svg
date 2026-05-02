@@ -1,6 +1,6 @@
 <svg width="960" height="360" viewBox="0 0 960 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Flowie mascot placeholder</title>
-  <desc id="desc">A cheerful placeholder banner for the Flowie mascot.</desc>
+  <title id="title">Flowie puppy mascot placeholder</title>
+  <desc id="desc">A cheerful placeholder banner for Flowie, the puppy mascot.</desc>
   <rect width="960" height="360" rx="32" fill="#F6F8FB"/>
   <rect x="24" y="24" width="912" height="312" rx="28" fill="#FFFFFF" stroke="#D8DEE8" stroke-width="2"/>
   <circle cx="222" cy="174" r="74" fill="#BFE7D2"/>
@@ -8,11 +8,14 @@
   <circle cx="202" cy="166" r="8" fill="#17313B"/>
   <circle cx="248" cy="166" r="8" fill="#17313B"/>
   <path d="M203 204c16 15 35 15 52 0" stroke="#17313B" stroke-width="8" stroke-linecap="round"/>
-  <path d="M171 111c19-27 54-43 87-35-11 21-32 37-62 44" fill="#7AD0A7"/>
-  <path d="M288 108c29-2 56 14 69 40-27 4-53-5-75-29" fill="#8ED9B7"/>
+  <path d="M165 104c26-38 70-45 92-27-11 30-33 52-68 64" fill="#7AD0A7"/>
+  <path d="M286 104c40-15 75 6 88 42-34 5-65-6-91-34" fill="#8ED9B7"/>
+  <ellipse cx="226" cy="190" rx="29" ry="21" fill="#DDF5E9"/>
+  <path d="M218 184c5-7 14-7 20 0-4 7-15 7-20 0Z" fill="#17313B"/>
+  <path d="M228 190v10" stroke="#17313B" stroke-width="5" stroke-linecap="round"/>
   <rect x="390" y="106" width="340" height="28" rx="14" fill="#D8DEE8"/>
   <rect x="390" y="158" width="430" height="22" rx="11" fill="#E7EBF1"/>
   <rect x="390" y="198" width="386" height="22" rx="11" fill="#E7EBF1"/>
   <rect x="390" y="248" width="210" height="34" rx="17" fill="#54B68A"/>
-  <text x="632" y="274" fill="#6B7688" font-family="Arial, sans-serif" font-size="22" font-weight="700">Flowie mascot coming soon</text>
+  <text x="592" y="274" fill="#6B7688" font-family="Arial, sans-serif" font-size="22" font-weight="700">Flowie puppy mascot coming soon</text>
 </svg>

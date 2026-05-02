@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Flowie's Treat Cart</title>
+    <title>Flowie's Puppy Treat Cart</title>
     <style>
       :root {
         --soft-sun: #ffd966;
@@ -400,7 +400,7 @@
     <div class="app-shell">
       <header class="topbar">
         <a class="brand" href="#home" data-testid="nav-home">
-          <strong>Flowie's Treat Cart</strong>
+          <strong>Flowie's Puppy Treat Cart</strong>
           <span>Mock shop for app-flow verification</span>
         </a>
         <nav class="nav" aria-label="Main navigation">
@@ -421,28 +421,28 @@
           name: "Sun Star Biscuit",
           price: 4,
           color: "Soft Sun Yellow",
-          description: "A bright biscuit for Flowie's long streaming days.",
+          description: "A bright biscuit for Flowie's post-walk zoomies.",
         },
         {
           id: "peach-cloud-mochi",
           name: "Peach Cloud Mochi",
           price: 6,
           color: "Peach",
-          description: "Soft mochi with a mellow peach center.",
+          description: "A soft peachy treat for tiny tail-wag celebrations.",
         },
         {
           id: "mint-sparkle-pop",
           name: "Mint Sparkle Pop",
           price: 5,
           color: "Mint",
-          description: "Cool mint crunch with a tiny sparkle snap.",
+          description: "Cool mint crunch for a very good puppy.",
         },
         {
           id: "lavender-dream-drop",
           name: "Lavender Dream Drop",
           price: 7,
           color: "Lavender",
-          description: "A sleepy lavender treat for post-debut cooldowns.",
+          description: "A sleepy lavender treat for puppy nap cooldowns.",
         },
       ];
 
@@ -522,7 +522,7 @@
         }));
 
         return {
-          mascot: "Flowie",
+          puppy: "Flowie",
           currency: "USD",
           items,
           totals: {
@@ -538,7 +538,7 @@
           ? payload.items.reduce((total, item) => total + item.unitPrice * item.quantity, 0)
           : 0;
 
-        if (payload.mascot !== "Flowie") errors.push("mascot must be Flowie");
+        if (payload.puppy !== "Flowie") errors.push("puppy must be Flowie");
         if (payload.currency !== "USD") errors.push("currency must be USD");
         if (!Array.isArray(payload.items) || payload.items.length === 0) errors.push("items must include at least one line");
         if (Array.isArray(payload.items)) {
@@ -625,15 +625,15 @@
         return `
           <section class="hero" data-testid="home-page">
             <div class="hero-copy">
-              <h1>Flowie Treats</h1>
-              <p class="lead">A tiny mock storefront for buying mascot snacks, updating a basket, moving across pages, and proving the checkout request payload.</p>
+              <h1>Flowie Puppy Treats</h1>
+              <p class="lead">A tiny mock storefront for buying puppy treats, updating a basket, moving across pages, and proving the checkout request payload.</p>
               <div class="actions">
                 <a class="primary-button" href="#shop" data-testid="start-shopping">Shop treats</a>
                 <a class="secondary-button" href="#cart" data-testid="review-basket">Review basket</a>
               </div>
             </div>
-            <div class="placeholder" role="img" aria-label="Placeholder for Flowie mascot landing image" data-testid="placeholder-landing-mascot">
-              Placeholder: landing page mascot image
+            <div class="placeholder" role="img" aria-label="Placeholder for Flowie puppy landing image" data-testid="placeholder-landing-puppy">
+              Placeholder: Flowie puppy landing image
             </div>
           </section>
         `;
@@ -644,8 +644,8 @@
           <section data-testid="shop-page">
             <div class="page-header">
               <div>
-                <h2>Shop treats for Flowie</h2>
-                <p class="lead">Pick a few snacks, then change pages and confirm the basket keeps its state.</p>
+                <h2>Shop puppy treats for Flowie</h2>
+                <p class="lead">Pick a few snacks for Flowie, then change pages and confirm the basket keeps its state.</p>
               </div>
               <a class="pill-button" href="#cart" data-testid="shop-review-cart">Basket (${cartCount()})</a>
             </div>
@@ -714,7 +714,7 @@
                           )
                           .join("")}
                       </div>`
-                    : `<div class="empty" data-testid="empty-cart">Flowie's basket is empty.</div>`
+                    : `<div class="empty" data-testid="empty-cart">Flowie's puppy basket is empty.</div>`
                 }
               </div>
               <aside class="panel summary" aria-label="Order summary">
@@ -727,7 +727,7 @@
                   <strong data-testid="summary-subtotal">${money(subtotal())}</strong>
                 </div>
                 <button class="primary-button" type="button" data-action="checkout" data-testid="checkout-button" ${entries.length ? "" : "disabled"}>
-                  Checkout for Flowie
+                  Checkout puppy treats
                 </button>
                 <p class="muted" data-testid="checkout-status">${state.checkoutStatus || "Ready"}</p>
               </aside>
@@ -741,7 +741,7 @@
         return `
           <section class="success" data-testid="success-page">
             <h2>Checkout request accepted</h2>
-            <p class="lead">The mocked checkout endpoint accepted Flowie's treat order.</p>
+            <p class="lead">The mocked checkout endpoint accepted Flowie's puppy treat order.</p>
             <div class="summary-row">
               <span>Mock order</span>
               <strong data-testid="order-id">${state.lastOrder?.orderId || "pending"}</strong>

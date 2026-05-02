@@ -1,7 +1,7 @@
 # Flow: flowie-treat-checkout
 
 ## Purpose
-Buy treats for Flowie from the static demo app, update basket quantities across pages, submit checkout, and verify the mocked checkout request payload.
+Buy puppy treats for Flowie from the static demo app, update basket quantities across pages, submit checkout, and verify the mocked checkout request payload.
 
 ## Preconditions
 - Open `index.html` from a clean browser state.
@@ -10,7 +10,7 @@ Buy treats for Flowie from the static demo app, update basket quantities across 
 ## Steps
 1. Navigate to `/index.html#home`.
 2. Assert `[data-testid="home-page"]` is visible.
-3. Assert `[data-testid="placeholder-landing-mascot"]` is visible.
+3. Assert `[data-testid="placeholder-landing-puppy"]` is visible.
 4. Click `[data-testid="start-shopping"]`.
 5. Assert `[data-testid="shop-page"]` is visible.
 6. Assert `[data-testid="placeholder-shop-treat-sun-star-biscuit"]` is visible.
@@ -31,7 +31,7 @@ Buy treats for Flowie from the static demo app, update basket quantities across 
 21. Assert `[data-testid="order-id"]` equals `flowie-001`.
 22. Assert `[data-testid="mock-request-log"]` contains `"url": "/api/checkout"`.
 23. Assert `[data-testid="mock-request-log"]` contains `"method": "POST"`.
-24. Assert `[data-testid="mock-request-log"]` contains `"mascot": "Flowie"`.
+24. Assert `[data-testid="mock-request-log"]` contains `"puppy": "Flowie"`.
 25. Assert `[data-testid="mock-request-log"]` contains `"productId": "sun-star-biscuit"` and `"quantity": 2`.
 26. Assert `[data-testid="mock-request-log"]` contains `"productId": "peach-cloud-mochi"` and `"quantity": 1`.
 27. Assert `[data-testid="mock-request-log"]` contains `"productId": "mint-sparkle-pop"` and `"quantity": 1`.
@@ -40,12 +40,12 @@ Buy treats for Flowie from the static demo app, update basket quantities across 
 
 ## Assertions
 - Home, shop, cart, and success pages are each reachable.
-- Landing mascot and shop treat placeholders are visible.
+- Landing puppy and shop treat placeholders are visible.
 - Basket state survives navigating from cart back to shop and then back to cart.
 - The final basket has 4 items.
 - The subtotal is `$19.00`.
 - The mocked checkout request is sent to `/api/checkout` with method `POST`.
-- The mocked checkout request body contains mascot `Flowie`.
+- The mocked checkout request body contains puppy `Flowie`.
 - The mocked checkout request body contains 2 Sun Star Biscuits, 1 Peach Cloud Mochi, and 1 Mint Sparkle Pop.
 - The mocked checkout request body contains subtotal `19`.
 - The mocked endpoint validation returns `"ok": true`.

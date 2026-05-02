@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/flowie-placeholder.svg" alt="Flowie mascot placeholder" width="720">
+  <img src="docs/assets/flowie-placeholder.svg" alt="Flowie puppy mascot placeholder" width="720">
 </p>
 
 <h1 align="center">Codex Flow</h1>
@@ -176,7 +176,7 @@ Depending on your request, Codex Flow may create or update:
 
 ## Flowie Demo
 
-Flowie is the example app and mascot for this project. The demo shows a storefront checkout flow with screenshots, mocked checkout logging, markdown flow docs, and a generated repo E2E test.
+Flowie is the example app and puppy mascot for this project. The demo shows a puppy treat checkout flow with screenshots, mocked checkout logging, markdown flow docs, and a generated repo E2E test.
 
 Demo files live in `demo/flowie/`.
 

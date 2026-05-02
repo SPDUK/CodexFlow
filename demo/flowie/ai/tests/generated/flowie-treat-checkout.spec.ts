@@ -7,12 +7,12 @@ async function capture(page, name: string) {
   await page.screenshot({ path: `${evidenceDir}/${name}`, fullPage: true });
 }
 
-test("user can buy treats for Flowie and validate the mocked checkout request", async ({ page }) => {
+test("user can buy puppy treats for Flowie and validate the mocked checkout request", async ({ page }) => {
   await mkdir(evidenceDir, { recursive: true });
 
   await page.goto("/index.html#home");
   await expect(page.getByTestId("home-page")).toBeVisible();
-  await expect(page.getByTestId("placeholder-landing-mascot")).toBeVisible();
+  await expect(page.getByTestId("placeholder-landing-puppy")).toBeVisible();
   await capture(page, "01-home.png");
 
   await page.getByTestId("start-shopping").click();
@@ -51,7 +51,7 @@ test("user can buy treats for Flowie and validate the mocked checkout request", 
   expect(request.url).toBe("/api/checkout");
   expect(request.method).toBe("POST");
   expect(request.status).toBe(201);
-  expect(request.body.mascot).toBe("Flowie");
+  expect(request.body.puppy).toBe("Flowie");
   expect(request.body.currency).toBe("USD");
   expect(request.body.totals).toEqual({ itemCount: 4, subtotal: 19 });
   expect(quantities).toEqual({
