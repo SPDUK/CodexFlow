@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Flow"
+  short_description: "Browser-verified flows and optional E2E tests"
+  default_prompt: "Use $codex-flow to build, verify, document, and optionally turn this feature flow into a Playwright E2E test."

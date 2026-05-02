@@ -1,0 +1,4 @@
+{
+  "version": 1,
+  "notes": "Prefer data-testid selectors. Add shared stable selectors here only when they are reused across flows."
+}

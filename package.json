@@ -1,0 +1,20 @@
+{
+  "name": "codex-flow-repo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "demo/flowie"
+  ],
+  "scripts": {
+    "validate:skill": "node tools/validate-skill.mjs .agents/skills/codex-flow",
+    "validate:flows": "node tools/validate-flows.mjs demo/flowie/ai/flows",
+    "validate:install": "node tools/install-smoke-test.mjs .agents/skills/codex-flow",
+    "test:validators": "node --test tools/tests/*.test.mjs",
+    "test:demo": "npm --prefix demo/flowie test",
+    "test": "npm run validate:skill && npm run validate:flows && npm run validate:install && npm run test:validators && npm run test:demo"
+  },
+  "devDependencies": {
+    "yaml": "^2.8.1"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "flowie-codex-flow-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "validate:flow": "node ../../.agents/skills/codex-flow/scripts/validate-flow.mjs ai/flows/flowie-treat-checkout.md",
+    "test": "npm run validate:flow && npm run test:e2e:flowie",
+    "test:e2e": "playwright test",
+    "test:e2e:flowie": "playwright test ai/tests/generated/flowie-treat-checkout.spec.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  }
+}
