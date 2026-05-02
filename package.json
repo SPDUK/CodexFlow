@@ -7,14 +7,20 @@
     "demo/flowie"
   ],
   "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "build": "npm run clean && tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
     "validate:skill": "node tools/validate-skill.mjs .agents/skills/codex-flow",
     "validate:flows": "node tools/validate-flows.mjs demo/flowie/ai/flows",
     "validate:install": "node tools/install-smoke-test.mjs .agents/skills/codex-flow",
     "test:validators": "node --test tools/tests/*.test.mjs",
+    "test:ts": "npm run build && node --test dist/test/*.test.js",
     "test:demo": "npm --prefix demo/flowie test",
-    "test": "npm run validate:skill && npm run validate:flows && npm run validate:install && npm run test:validators && npm run test:demo"
+    "test": "npm run typecheck && npm run test:ts && npm run validate:skill && npm run validate:flows && npm run validate:install && npm run test:validators && npm run test:demo"
   },
   "devDependencies": {
+    "@types/node": "^20.19.39",
+    "typescript": "^5.9.3",
     "yaml": "^2.8.1"
   }
 }

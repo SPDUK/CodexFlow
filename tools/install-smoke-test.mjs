@@ -27,6 +27,7 @@ async function installSmokeTest(skillDir) {
       "SKILL.md",
       "agents/openai.yaml",
       "references/flow-schema.md",
+      "references/evidence-system.md",
       "references/playwright-finalization.md",
       "scripts/validate-flow.mjs",
     ]) {

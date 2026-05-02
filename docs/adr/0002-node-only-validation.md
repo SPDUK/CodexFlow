@@ -2,7 +2,7 @@
 
 ## Context
 
-The project originally used Python for markdown flow validation. Contributors requested a Node-only workflow to match the demo and Playwright stack.
+The project originally used Python for markdown flow validation. Contributors requested a Node-only workflow to match the demo and browser verification stack.
 
 ## Decision
 
@@ -10,7 +10,7 @@ All repository validation uses Node.js. The installable skill includes a depende
 
 ## Consequences
 
-Contributors only need Node.js and npm. CI has a smaller setup surface. YAML parsing for repository validation uses the root `yaml` dev dependency rather than ad hoc parsing.
+Contributors only need the repo's Node toolchain. CI has a smaller setup surface. YAML parsing for repository validation uses the root `yaml` dev dependency rather than ad hoc parsing.
 
 ## Alternatives Considered
 

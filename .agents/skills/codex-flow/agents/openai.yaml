@@ -1,4 +1,4 @@
 interface:
   display_name: "Codex Flow"
-  short_description: "Browser-verified flows and optional E2E tests"
-  default_prompt: "Use $codex-flow to build, verify, document, and optionally turn this feature flow into a Playwright E2E test."
+  short_description: "Codex-native flow evidence and PR proof"
+  default_prompt: "Use $codex-flow to verify this product flow with Codex-native screenshots, logs, and PR-ready proof."

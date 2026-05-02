@@ -1,17 +1,23 @@
-# Playwright Finalization
+# Repo E2E Finalization
 
-Use this reference only after the user approves turning a verified flow into an E2E test.
+Use this reference only after the user approves turning a verified flow into a long-term repo test.
+
+Codex Flow does not own a separate browser runner. Prefer the repository's existing E2E framework and scripts. If the repo already uses Playwright, align with that setup. If the repo uses another framework, adapt to the existing framework. If no E2E framework exists, ask before adding one.
 
 ## Generation Rules
 
 - Derive the test from the latest verified markdown flow.
-- Keep test names user-centered: `test("user can complete checkout", ...)`.
-- Use `page.getByTestId`, `page.getByRole`, or `page.getByLabel` before CSS selectors.
+- Keep test names user-centered, such as `user can complete checkout`.
+- Prefer stable selectors: test IDs, accessible roles, labels, and stable visible text.
 - Keep test data isolated and repeatable.
-- Avoid arbitrary sleeps. Prefer locator assertions and URL assertions.
-- Capture screenshots at major milestones using deterministic filenames.
+- Avoid arbitrary sleeps. Prefer framework-native locator assertions and URL assertions.
+- Capture screenshots at major milestones only when the repo test setup supports screenshot output.
 
-## Suggested Test Shape
+## Playwright Repos
+
+When the consuming repo already uses Playwright, follow its existing config, fixtures, routes, screenshot conventions, and commands.
+
+Suggested shape for Playwright repos:
 
 ```ts
 import { expect, test } from "@playwright/test";
@@ -25,23 +31,22 @@ test("user can complete checkout", async ({ page }) => {
 });
 ```
 
-## Screenshot Capture
+## Evidence Storage
 
-Save screenshots beside the flow document, not inside Playwright's transient output directory:
+Save durable evidence beside the flow document when the repo tooling supports it:
 
-```ts
-await page.screenshot({ path: "ai/flows/checkout/2026-04-25/01-login.png", fullPage: true });
+```text
+ai/flows/checkout/<timestamp>/01-login.png
+ai/flows/checkout/<timestamp>/run.md
+ai/flows/checkout/<timestamp>/evidence.json
 ```
 
-Capture after:
-
-- Initial loaded state
-- Each major user decision
-- Final success or failure state
+Only reference screenshot and log artifacts that the active Codex or repo tooling actually produced.
 
 ## Verification Order
 
-1. Run the generated spec alone.
-2. Fix test-only issues without changing feature behavior unless a real bug is found.
-3. Run the repo's full E2E command if available.
-4. Update the flow evidence section and run notes.
+1. Re-run the markdown flow through Codex browser or existing repo automation.
+2. Generate or update the repo test only after explicit approval.
+3. Run the specific repo test first.
+4. Run the broader E2E command if the repo has one and time allows.
+5. Update the flow evidence section and run notes.
